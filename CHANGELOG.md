@@ -6,6 +6,10 @@ stricter subset of Keep a Changelog).
 
 ## [Unreleased]
 
+### Fixed
+
+- Exclude hidden files/directories and symlinks when copying artifact inputs and forwarding prior-run artifacts in `crs-compose`.
+
 ### Changed
 
 - Auditing CRS type: does not require a target harness and produces bug-candidates
